@@ -7,6 +7,7 @@
 [api]: API
 [reporters]: Reporters
 [suppliers]: Suppliers
+[coordinators]: Coordinators
 [t-and-c]: Terms-and-Conditions
 
 # VINCE-NT Documentation
@@ -18,4 +19,5 @@
   * [API][api]
 * [Reporters][reporters]
 * [Suppliers][suppliers]
+* [Coordinators][coordinators]
 * [Terms and Conditions][t-and-c]
