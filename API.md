@@ -7,4 +7,4 @@ API keys can be generated and managed at two distinct levels depending on your a
 
 To obtain an API key, see All Users: [Generate an API Key](All-Users#102-generate-an-api-key).
 
-[API documentation](https://vulnerabilities.cisa.gov/swagger/) is available to authenticated users.
+[API documentation](https://vulnerabilities.cisa.gov/swagger/) is available to authenticated users. Click [here](https://vulnerabilities.cisa.gov/) to create a VINCE-NT account and view API documentation.
