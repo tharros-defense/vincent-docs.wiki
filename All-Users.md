@@ -72,7 +72,7 @@ Create an account through the CISA Registration Portal (which uses Okta as the a
 
 17.	Select [Log in or sign up].
 
-18.	You should now be logged in to VINCE-NT. If your previous session timed out, you will need to [Log in to VINCE-NT].
+18.	You should now be logged in to VINCE-NT. Sessions are limited to 20 minutes and if your previous session timed out, you will need to Log in to [VINCE-NT](https://vulnerabilities.cisa.gov/).
 
 19.	When you first log in, you will be presented with the VINCE-NT Terms and Conditions. Scroll through the text and select [I Accept] to continue to use VINCE-NT.
 
