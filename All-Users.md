@@ -222,6 +222,12 @@ After creating an account you can log in to VINCE-NT.
 
 5. Edit, Set up, or Remove authentication methods as desired.
 
+   1. Self-service MFA reset is permitted if and only if the user has at least two secondary authentication factors enrolled and active.
+
+      1. Multiple Factors Configured: The user may initiate and complete a self-service MFA reset using an alternate registered factor.
+
+      2. Single Factor Configured: If only one factor is configured, self-service reset is unavailable. The user must contact the Technology Operations Center (TOC) to request an administrative MFA reset in Okta. 
+
 ## 9. Get Help
 
 ### 9.1 Logging In
