@@ -18,19 +18,19 @@ To interact with the platform programmatically—specifically for reporting new 
 Standard accounts cannot submit vulnerability reports through the API by default. You must be assigned an explicit reporting role.
 Required Role
 
-- Role Name: Vulnerability Reporter (or the organization's equivalent elevated submission role).
+1. Role Name: Vulnerability Reporter (or the organization's equivalent elevated submission role).
 
-- Scope: Can be provisioned for individual user accounts or managed centrally at the Group level for automated pipelines and team tooling.
+2. Scope: Can be provisioned for individual user accounts or managed centrally at the Group level for automated pipelines and team tooling.
 
 ### How to Request the Role
 
-- Log into your account on the platform.
+1. Log into your account on the platform.
 
-- Navigate to your Account Settings or Group Administration panel.
+2. Navigate to your Account Settings or Group Administration panel.
 
-- Select Access Requests or Role Management.
+3. Select Access Requests or Role Management.
 
-- Submit a role elevation request specifying API Vulnerability Submission access. Provide a brief justification outlining your automation or integration use case.
+4. Submit a role elevation request specifying API Vulnerability Submission access. Provide a brief justification outlining your automation or integration use case.
 
 *Once an administrator approves the request, the updated permissions will bind to your user profile or group token scope*
 
@@ -38,13 +38,13 @@ Required Role
 
 Once your account or group has been granted the required non-default role:
 
-- Navigate to Profile Settings -> API Keys (or your Group Settings -> API Management tab if managing keys at the group level).
+1. Navigate to [Profile] -> Select [MFA/API] tab
 
-- Click Generate New API Key.
+2. Select [Generate API Key].
 
-- Provide a descriptive label (e.g., ci-cd-vulnerability-reporter) to track usage.
+3. Provide a descriptive label (e.g., ci-cd-vulnerability-reporter) to track usage.
 
-- Copy and securely store your API key. Note: For security reasons, the secret will only be displayed once.
+4. (Optional) Copy and securely store your API key. Note: For security reasons, the secret will only be displayed once.
 
 ## 3. API Call: Reporting a New Vulnerability
 
