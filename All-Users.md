@@ -216,14 +216,17 @@ After creating an account you can log in to VINCE-NT.
 
 2. If necessary, log in.
 
-3. Select the drop down under your profile name in the top right, select [Account settings].
+3. Select the dropdown under your profile name in the top right, select [Account settings].
 
-4. Locate "Security Methods" on webpage.
+4. Scroll down to Security Methods.
 
 5. Edit, Set up, or Remove authentication methods as desired.
 
-   1. Multiple Factors Configured: Self-service MFA reset is permitted if and only if the user has at least two secondary authentication factors enrolled and active.
- 
+   1. Self-service MFA reset is permitted if and only if the user has at least two secondary authentication factors enrolled and active.
+
+      1. Multiple Factors Configured: The user may initiate and complete a self-service MFA reset using an alternate registered factor.
+
+      2. Single Factor Configured: If only one factor is configured, self-service reset is unavailable. The user must contact the Technology Operations Center (TOC) to request an administrative MFA reset in Okta. 
 
 ## 9. Get Help
 
@@ -234,8 +237,6 @@ For issues related to logging in, including multi-factor security method and pas
 1. Visit [https://access.cisa.gov/faq](https://access.cisa.gov/faq "CISA Registration Portal Frequently Asked Questions").
 
 2. Send mail to the [CISA Technical Operations Center](mailto:TOC@cisa.dhs.gov).
-
-3. Single Factor Configured: If only one factor is configured, self-service reset is unavailable. The user must contact the Technology Operations Center (TOC) to request an administrative MFA reset in Okta. 
 
 ### 9.2 Report a Bug or Request a Feature
 
@@ -294,3 +295,35 @@ For issues related to logging in, including multi-factor security method and pas
 2. Make any desired changes.
 
 3. Select [Save Changes] at the bottom of the screen.
+
+## 11. Session Inactivity Timeouts
+
+To reactivate your account after inactivity:
+
+1. Upon attempting to log in to VINCE-NT, you will be redirected to the "Login Canceled" screen.
+
+2. Select [Try Again].
+
+3. Select [Login or Sign Up].
+
+4. Select [New User Registration] at the bottom of the page.
+
+5. Enter your email.
+
+6. You will be redirected to the Okta portal login screen. Complete the authentication steps to log in.
+
+7. You will be redirected to the registration portal to update your registration information.
+
+8. From the drop-down, select [VINCE-NT].
+
+9. Update/confirm your registration information. Note that changing your screen name **does not** change it in the application.
+
+10. After completing the registration dialogues, you will see a dialog stating that your access has been granted.
+
+11. Select [Sign In] to sign in to the application, which will redirect you to the Okta portal dashboard. 
+
+12. Select the [VINCE-NT] tile.
+
+13. Log in to the application.
+
+14. Your account has been reactivated.
