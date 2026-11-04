@@ -1,9 +1,9 @@
-VINCE-NT provides a REST API.
+# VINCE-NT provides a REST API.
 
 API keys can be generated and managed at two distinct levels depending on your access requirements:
 
-* Individual User Level: Ideal for personal automation, scripts, and localized 
-* Group Level: Ideal for shared team workflows, centralized administration, and organizational integration. Visit [Suppliers](https://github.com/tharros-defense/vincent-docs/wiki/Suppliers) for group level API documentation.
+1. Individual User Level: Ideal for personal automation, scripts, and localized 
+2. Group Level: Ideal for shared team workflows, centralized administration, and organizational integration. Visit [Suppliers](https://github.com/tharros-defense/vincent-docs/wiki/Suppliers) for group level API documentation.
 
 To obtain an API key, see All Users: [Generate an API Key](All-Users#102-generate-an-api-key).
 
