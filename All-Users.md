@@ -325,5 +325,3 @@ To reactivate your account after inactivity:
 12. Select the [VINCE-NT] tile.
 
 13. Log in to the application.
-
-14. Your account has been reactivated.
