@@ -218,15 +218,11 @@ After creating an account you can log in to VINCE-NT.
 
 3. Select the dropdown under your profile name in the top right, select [Account settings].
 
-4. Scroll down to Security Methods.
+4. Locate "Security Methods" on the webpage.
 
 5. Edit, Set up, or Remove authentication methods as desired.
 
-   1. Self-service MFA reset is permitted if and only if the user has at least two secondary authentication factors enrolled and active.
-
-      1. Multiple Factors Configured: The user may initiate and complete a self-service MFA reset using an alternate registered factor.
-
-      2. Single Factor Configured: If only one factor is configured, self-service reset is unavailable. The user must contact the Technology Operations Center (TOC) to request an administrative MFA reset in Okta. 
+   1. Multiple Factors Configured: Self-service MFA reset is permitted if and only if the user has at least two secondary authentication factors enrolled and active.
 
 ## 9. Get Help
 
@@ -237,6 +233,8 @@ For issues related to logging in, including multi-factor security method and pas
 1. Visit [https://access.cisa.gov/faq](https://access.cisa.gov/faq "CISA Registration Portal Frequently Asked Questions").
 
 2. Send mail to the [CISA Technical Operations Center](mailto:TOC@cisa.dhs.gov).
+
+3. Single Factor Configured: If only one factor is configured, self-service reset is unavailable. The user must contact the Technology Operations Center (TOC) to request an administrative MFA reset in Okta.
 
 ### 9.2 Report a Bug or Request a Feature
 
