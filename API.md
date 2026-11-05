@@ -11,16 +11,9 @@ To obtain an API key, see All Users: [Generate an API Key](All-Users#102-generat
 
 # API Authentication & Vulnerability Reporting
 
-To interact with the platform programmatically—specifically for reporting new vulnerabilities via the API—standard user permissions are insufficient. Submitting vulnerability reports requires a specialized, non-default role and an active API key.
+Upon initial sign up, users are given the "Reporter" role by default and have the permissions to submit vulnerabilities in VINCE-NT. If a user wishes to change their role, they can [request a new role](https://github.com/tharros-defense/vincent-docs/wiki/API#how-to-request-the-role).
 
-## 1. Role Requirements & Request Process
-
-Standard accounts cannot submit vulnerability reports through the API by default. You must be assigned an explicit reporting role.
-Required Role
-
-1. Role Name: Vulnerability Reporter (or the organization's equivalent elevated submission role).
-
-2. Scope: Can be provisioned for individual user accounts or managed centrally at the Group level for automated pipelines and team tooling.
+Similarly, for suppliers, default group users are also given the "Reporter" role and can submit vulnerabilities in VINCE-NT. For documentation on creating and joining supplier groups, please see [Suppliers](https://github.com/tharros-defense/vincent-docs/wiki/Suppliers).
 
 ### How to Request the Role
 
