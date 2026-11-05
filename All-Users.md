@@ -296,7 +296,7 @@ For issues related to logging in, including multi-factor security method and pas
 
 ## 11. Session Inactivity Timeouts
 
-To reactivate your account after inactivity:
+VINCE-NT enforces a 20 minute session inactivity timeout. CISA ICAM (Okta) enforces a 60 minute token lifetime. If you do not log in for 30 days, you will need to reactivate your account.
 
 1. Upon attempting to log in to VINCE-NT, you will be redirected to the "Login Canceled" screen.
 
