@@ -284,6 +284,8 @@ For issues related to logging in, including multi-factor security method and pas
 
    1. If you are concerned that your API key was exposed, generate a new API key. This invalidates the previous API key.
 
+Supplier Group Administrators can also [manage Group API Keys](Suppliers#55-api). 
+
 ### 10.3 Configure Email Preferences 
 
 1. Select the [Email Preferences] tab.
