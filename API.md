@@ -24,13 +24,11 @@ Required Role
 
 ### How to Request the Role
 
-1. Log into your account on the platform.
+1. Once logged in, select [Inbox].
 
-2. Navigate to your Account Settings or Group Administration panel.
+2. Select [Send a Message].
 
-3. Select Access Requests or Role Management.
-
-4. Submit a role elevation request specifying API Vulnerability Submission access. Provide a brief justification outlining your automation or integration use case.
+3. Send a message to the coordination team requesting a new role. Please provide a justification and use case for the new role.
 
 *Once an administrator approves the request, the updated permissions will bind to your user profile or group token scope*
 
