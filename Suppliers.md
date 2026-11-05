@@ -84,7 +84,7 @@ Supplier Group Administrators can manage Group membership and Group settings.
 
 2. Modify [Organization Contact Information]. 
 
-3. Note that [SUPPORT EMAIL ADDRESS] entries are used for Group notifications and cannot be used for user accounts. 
+Note that [SUPPORT EMAIL ADDRESS] entries are used for Group notifications and cannot be used for user accounts. 
 
 ### 5.3 Permissions 
 
@@ -106,7 +106,9 @@ Supplier Group Administrators can manage Group membership and Group settings.
 
 2. [Verify] or [Remove] users that are requesting access to your Group. 
 
-### 5.5 API 
+### 5.5 API
+
+To manage Group API Keys:
 
 1. Select the [API] tab. 
 
