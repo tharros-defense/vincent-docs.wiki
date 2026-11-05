@@ -312,13 +312,13 @@ VINCE-NT enforces a 20 minute inactivity timeout. The CISA ICAM authentication p
 
 7. Update your registration information in the registration portal.
 
-8. From the drop-down, select [VINCE-NT].
+8. From the "Application" drop-down, select [VINCE-NT].
 
-9. Update/confirm your registration information. Note that changing your screen name **does not** change it in the application.
+9. Update/confirm your Organization and Personal Details. Note that changing your screen name **does not** change it in the application.
 
 10. After completing the registration dialogues, you will see a dialog stating that your access has been granted.
 
-11. Select [Sign In] to sign in to the application, which will redirect you to the Okta portal dashboard. 
+11. Select [Sign In to your CISA application] to sign in to the application, which will redirect you to the Okta portal dashboard. 
 
 12. Select the [VINCE-NT] tile.
 
