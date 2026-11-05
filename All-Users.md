@@ -220,9 +220,7 @@ After creating an account you can log in to VINCE-NT.
 
 4. Locate "Security Methods" on the webpage.
 
-5. Edit, Set up, or Remove authentication methods as desired.
-
-   1. Multiple Factors Configured: Self-service MFA reset is permitted if and only if the user has at least two secondary authentication factors enrolled and active.
+5. Set up, Reset, or Remove authentication methods as desired.
 
 ## 9. Get Help
 
