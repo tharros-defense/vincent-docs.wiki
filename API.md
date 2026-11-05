@@ -36,15 +36,10 @@ Required Role
 
 ## 2. Generating an API Key
 
-Once your account or group has been granted the required non-default role:
+For suppliers, please view section 5.5 located in [Suppliers](https://github.com/tharros-defense/vincent-docs/wiki/Suppliers#55-api)for instructions.
 
-1. Navigate to [Profile] -> Select [MFA/API] tab
+For all other users, please view section 10.2 located in [All Users](https://github.com/tharros-defense/vincent-docs/wiki/All-Users#102-generate-an-api-key) for instructions.
 
-2. Select [Generate API Key].
-
-3. Provide a descriptive label (e.g., ci-cd-vulnerability-reporter) to track usage.
-
-4. (Optional) Copy and securely store your API key. Note: For security reasons, the secret will only be displayed once.
 
 ## 3. API Call: Reporting a New Vulnerability
 
