@@ -312,7 +312,7 @@ To reactivate your account after inactivity:
 
 6. You will be redirected to the Okta portal login screen. Complete the authentication steps to log in.
 
-7. You will be redirected to the registration portal to update your registration information.
+7. Update your registration information in the registration portal.
 
 8. From the drop-down, select [VINCE-NT].
 
