@@ -36,7 +36,7 @@ Required Role
 
 ## 2. Generating an API Key
 
-For suppliers, please view section 5.5 located in [Suppliers](https://github.com/tharros-defense/vincent-docs/wiki/Suppliers#55-api)for instructions.
+For suppliers, please view section 5.5 located in [Suppliers](https://github.com/tharros-defense/vincent-docs/wiki/Suppliers#55-api) for instructions.
 
 For all other users, please view section 10.2 located in [All Users](https://github.com/tharros-defense/vincent-docs/wiki/All-Users#102-generate-an-api-key) for instructions.
 
