@@ -9,13 +9,28 @@ To obtain an API key, see All Users: [Generate an API Key](All-Users#102-generat
 
 [API documentation](https://vulnerabilities.cisa.gov/swagger/) is available to authenticated users. Visit [VINCE-NT](https://vulnerabilities.cisa.gov/) to create a VINCE-NT account and view API documentation.
 
-# API Authentication & Vulnerability Reporting
+## API Submission Permissions
 
-Upon initial sign up, users are given the "Reporter" role by default and have the permissions to submit vulnerabilities in VINCE-NT. If a user wishes to change their role, they can [request a new role](https://github.com/tharros-defense/vincent-docs/wiki/API#how-to-request-the-role).
+1. **Default users cannot submit reports via the API.**
+   - A regular/default user (reporter) can submit reports through the standard interface but **cannot submit CSAF reports via the API by default**.
 
-Similarly, for suppliers, default group users are also given the "Reporter" role and can submit vulnerabilities in VINCE-NT. For documentation on creating and joining supplier groups, please see [Suppliers](https://github.com/tharros-defense/vincent-docs/wiki/Suppliers).
+2. **The `api_reporter` role is required for API submissions.**
+   - Users must be assigned the **`api_reporter`** role to submit CSAF reports via the API.
 
-### How to Request the Role
+3. **The `api_reporter` role can be assigned to API keys.**
+   - The **`api_reporter`** role may be granted to:
+     - User API keys
+     - Group API keys
+
+4. **Administrative privileges are required to grant API submission permissions.**
+   - Only users with the **`user_admin`** role or **superuser** privileges can assign the **`api_reporter`** role.
+   - To request a new role, please see [How to Request a new Role](https://github.com/tharros-defense/vincent-docs/wiki/API/_edit#how-to-request-the-role)
+
+5. **The `api_reporter` role authorizes API-based vulnerability submissions.**
+   - Once assigned, the user or API key is authorized to submit vulnerabilities and CSAF reports through the API.
+
+
+## How to Request a Role
 
 1. Once logged in, select [Inbox].
 
