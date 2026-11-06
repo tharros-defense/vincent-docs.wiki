@@ -306,7 +306,7 @@ VINCE-NT enforces a 20 minute inactivity timeout. The CISA ICAM authentication p
 
 4. Select [New User Registration] at the bottom of the page.
 
-5. Enter your email.
+5. Enter your email and select [Continue].
 
 6. You will be redirected to the Okta portal login screen. Complete the authentication steps to log in.
 
