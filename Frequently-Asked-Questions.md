@@ -44,9 +44,8 @@ Yes, users will need to make an account in VINCE-NT, as legacy VINCE accounts do
 You can still submit vulnerabilities without an account but creating a VINCE NT login is recommended for anyone who previously used VINCE, because it restores the full functionality, including improved reporting fields, case coordination tools, and access to updated guidance and support under CISA’s oversight.
 
 ## Does my VINCE-NT account expire after inactivity? 
-Yes, after 30 days of inactivity, your account will lose application access and require re-activation, as VINCE-NT uses CISA’S OKTA-based authentication system. Additionally, upon 20 minutes of inactivity, the application will timeout, however an active session will stay active due to OKTA's one-hour token lifetime, which automatically renews upon application use. These help to ensure that access to sensitive vulnerability coordination information is limited to active, verified users.
-If your account expires, you can simply sign in again and follow the prompts to restore access through the OKTA registration portal. If you continue to experience issues, contact the VINCE NT support team for assistance.
-
+Yes, after 30 days of inactivity, your account will lose application access and require [re-activation](#11-session-inactivity-timeouts), as VINCE-NT uses CISA’S OKTA-based authentication system. Additionally, upon 20 minutes of inactivity, the application will timeout, however an active session will stay active due to OKTA's one-hour token lifetime, which automatically renews upon application use. These help to ensure that access to sensitive vulnerability coordination information is limited to active, verified users.
+If your account expires, you can simply sign in again and follow the prompts to restore access through the OKTA registration portal. If you continue to experience issues, [contact the VINCE-NT support team](All-Users#91-logging-in) for assistance.
 
 ## What are some differences between VINCE-NT and VINCE?
 
