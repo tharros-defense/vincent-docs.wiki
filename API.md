@@ -24,7 +24,7 @@ To obtain an API key, see All Users: [Generate an API Key](All-Users#102-generat
 
 4. **Administrative privileges are required to grant API submission permissions.**
    - Only users with the **`user_admin`** role or **superuser** privileges can assign the **`api_reporter`** role.
-   - To request a new role, please see [How to Request a new Role](https://github.com/tharros-defense/vincent-docs/wiki/API/_edit#how-to-request-the-role)
+   - To request a new role, please see [How to Request a Role](https://github.com/tharros-defense/vincent-docs/wiki/API/_edit#how-to-request-the-role)
 
 5. **The `api_reporter` role authorizes API-based vulnerability submissions.**
    - Once assigned, the user or API key is authorized to submit vulnerabilities and CSAF reports through the API.
