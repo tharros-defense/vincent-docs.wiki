@@ -38,8 +38,6 @@ To obtain an API key, see All Users: [Generate an API Key](All-Users#102-generat
 
 3. Send a message to the coordination team requesting a new role. Please provide a justification and use case for the new role.
 
-*Once an administrator approves the request, the updated permissions will bind to your user profile or group token scope*
-
 ## 2. Generating an API Key
 
 For suppliers, please view section 5.5 located in [Suppliers](https://github.com/tharros-defense/vincent-docs/wiki/Suppliers#55-api) for instructions.
