@@ -22,7 +22,7 @@ Create an account through the CISA Registration Portal (which uses Okta as the a
 
 1. Visit [https://vulnerabilities.cisa.gov/](https://vulnerabilities.cisa.gov/ "VINCE-NT").
 
-2. Select [Log in or sign up]
+2. Select [Log in or sign up].
 
 3. Do not enter a [Username], do not select [Next], do not select [Sign in with PIV / CAC card].
 
@@ -192,7 +192,7 @@ After creating an account you can log in to VINCE-NT.
 
 4. If prompted with the password screen, proceed to step 5.
 
-   1. If prompted with a non-password authentication option, select [Verify with something else] then select [Password]
+   1. If prompted with a non-password authentication option, select [Verify with something else] then select [Password].
 
 5. Select [Forgot Password?].
 
