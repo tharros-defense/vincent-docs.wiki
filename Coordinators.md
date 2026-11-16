@@ -1,6 +1,6 @@
-Coordinators are ...
+Coordinator: A coordinator serves as a relay and information broker between stakeholders throughout the vulnerability management and disclosure process.
 
-Copied from the Suppliers page. In some cases s/Supplier/Coordinator will work, but not all.
+Coordinators are CISA staff and partners who triage, analyze, and manage vulnerability reports and cases. Coordinators draft and publish advisories (such as [ICSAs](https://www.cisa.gov/news-events/ics-advisories)) and operate a [CSAF trusted provider](https://github.com/cisagov/CSAF). Coordinators also operate multiple [CVE CNAs](https://www.cve.org/programorganization/cnas) to assign CVE IDs and publish CVE Records.
 
 ## 1. Register a new account 
 
