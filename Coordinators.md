@@ -290,4 +290,4 @@ NOTE: All supplier-provided status information must be approved by a Coordinator
 
 ### 13.3 Provide a Vendor Statement 
 
-In SEI VINCE, Suppliers (Vendors) can provide a Vendor Statement. In VINCE-NT, Suppliers can manage their Components and provide Status information, including Remediation Category, URL, and Remediation Details.
+Please see [Suppliers](https://github.com/tharros-defense/vincent-docs/wiki/Suppliers#133-provide-a-vendor-statement) for documentation on how to provide a Vendor Statement.
