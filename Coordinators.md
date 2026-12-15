@@ -149,7 +149,7 @@ See Case Management: [Communicate in a Case](Case-Management#2-communicate-in-a-
 
 See Case Management: [Communicate outside of a Case](Case-Management#3-communicate-outside-of-a-case).
 
-## 12. Manage Components 
+## 12. Managing Components 
 
 Components are arbitrary units of software such as products, projects, packages, operating systems, libraries, repositories, commits, dates, and probably more. A Supplier Group Administrator you can manage Components. Components are used to specify the status of software versions and ranges. A Component is called a Product in CSAF and CVE terms.
 
