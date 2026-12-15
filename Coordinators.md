@@ -110,15 +110,9 @@ Supplier Group Administrators can manage Group membership and Group settings.
 
 ### 5.5 API 
 
-1. Select the [API] tab. 
+Please see (Generate an API Key)[https://github.com/tharros-defense/vincent-docs/wiki/All-Users#102-generate-an-api-key] for API generation documentation.
 
-2. Select [Add API Key] to add Group API Keys. 
-
-   1. Copy the API key. You can select the API key to copy it. 
-
-   2. You will not be able to access the API key after generating it. Save the key somewhere safe. 
-
-3. In the [ACTION] column select the appropriate icons to [Remove API Key] or [Refresh API Key]. 
+Please see (API)[https://github.com/tharros-defense/vincent-docs/wiki/API] for general API documentation.
 
 ### 5.6 Be notified of new Cases 
 
