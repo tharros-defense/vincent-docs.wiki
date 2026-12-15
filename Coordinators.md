@@ -110,9 +110,9 @@ Supplier Group Administrators can manage Group membership and Group settings.
 
 ### 5.5 API 
 
-Please see (Generate an API Key)[https://github.com/tharros-defense/vincent-docs/wiki/All-Users#102-generate-an-api-key] for API generation documentation.
+Please see [Generate an API Key](https://github.com/tharros-defense/vincent-docs/wiki/All-Users#102-generate-an-api-key) for API generation documentation.
 
-Please see (API)[https://github.com/tharros-defense/vincent-docs/wiki/API] for general API documentation.
+Please see [API](https://github.com/tharros-defense/vincent-docs/wiki/API) for general API documentation.
 
 ### 5.6 Be notified of new Cases 
 
